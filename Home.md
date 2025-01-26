@@ -15,5 +15,5 @@ By the end of the course, students will be equipped with the practical skills ne
 ## Weekly Schedule:
 ### Week 1: Introduction to Network Security
 ### [Lab 1.1 - Routing and DMZ](https://github.com/JosephMayfield/SEC-350-01-02-03/wiki/Lab-1.1-%E2%80%90-Routing-and-DMZ)
-
+### [VYOS Tech Journal Entry](https://github.com/JosephMayfield/SEC-350-01-02-03/wiki/VYOS)
 
