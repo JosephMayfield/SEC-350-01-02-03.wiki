@@ -18,4 +18,5 @@ By the end of the course, students will be equipped with the practical skills ne
 ### [VYOS Tech Journal Entry](https://github.com/JosephMayfield/SEC-350-01-02-03/wiki/VYOS)
 ### [Syslog Tech Journal Entry](https://github.com/JosephMayfield/SEC-350-01-02-03/wiki/Syslog)
 ### Week 2: Lab 2.1 - Standardizing on Timezone
+### [SEC‐350 Lab 2.2 ‐ Syslog Organization on log01](https://github.com/JosephMayfield/SEC-350-01-02-03/wiki/SEC%E2%80%90350-Lab-2.2-%E2%80%90-Syslog-Organization-on-log01)
 
